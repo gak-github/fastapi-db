@@ -1,4 +1,4 @@
 uvicorn
-fastapi
+fastapi[standard]
 sqlalchemy
 psycopg2
